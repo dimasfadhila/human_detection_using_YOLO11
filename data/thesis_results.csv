@@ -1,0 +1,10 @@
+test_id,area,area_m2,data_type,file,actual_count,detected_count,detected_min,detected_max,manual_density,manual_level,notes
+1,Ruang Kelas,58,image,image_03.jpg,20,12,,,0.34,Sedang,
+2,Ruang Kelas,58,image,image_04.jpg,12,12,,,0.21,Rendah,
+3,Ruang Kelas,58,video,video_03.mp4,20,12,6,17,0.34,Sedang,"Detected count 12 = rounded midpoint of observed range 6-17 (thesis Table 4.4)."
+4,Lobi Lantai Dasar,180,image,image_01.jpg,40,22,,,0.22,Rendah,
+5,Lobi Lantai Dasar,180,image,image_02.jpg,32,18,,,0.18,Rendah,
+6,Lobi Lantai Dasar,180,video,video_01.mp4,40,17,12,22,0.22,Rendah,"Detected count 17 = midpoint of observed range 12-22 (thesis Table 4.4)."
+7,Selasar Lantai 7,98,image,image_05.jpg,14,8,,,0.14,Rendah,
+8,Selasar Lantai 7,98,image,image_06.jpg,15,7,,,0.15,Rendah,
+9,Selasar Lantai 7,98,video,video_04.mp4,16,12,8,15,0.16,Rendah,"Detected count 12 = rounded midpoint of observed range 8-15 (thesis Table 4.4)."
