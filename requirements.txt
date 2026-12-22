@@ -1,0 +1,4 @@
+ultralytics==8.4.253
+opencv-python==5.1.0.95
+PyYAML==6.0.5
+numpy==2.2.6

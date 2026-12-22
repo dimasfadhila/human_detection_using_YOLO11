@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Private/local-only material (thesis document, legacy scripts, raw notes)
+_private/
+
+# Raw test data and large media (privacy-sensitive; kept local only)
+data_test/
+
+# Model weights (Ultralytics downloads yolo11l.pt automatically if missing)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Generated outputs
+outputs/
+runs/
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.log

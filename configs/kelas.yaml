@@ -1,0 +1,19 @@
+name: Ruang Kelas
+area_m2: 58
+
+# Density thresholds in people/m2, following the thesis methodology:
+# Dmax = 1 / 1.9 = 0.526; Rendah <= 60% Dmax (0.316), Sedang <= 90% Dmax (0.474).
+thresholds:
+  low_max: 0.316
+  medium_max: 0.474
+
+# Frames are resized to this resolution before inference (matches the thesis).
+resize: [1280, 720]
+
+# ROI as normalized polygon coordinates (0..1) relative to the resized frame.
+# Full frame by default; replace with a smaller polygon to count only one zone.
+roi:
+  - [0.0, 0.0]
+  - [1.0, 0.0]
+  - [1.0, 1.0]
+  - [0.0, 1.0]

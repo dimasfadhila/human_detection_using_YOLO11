@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crowd-density-yolo11"
+version = "1.0.0"
+description = "Human crowd density detection using pretrained YOLO11 and area-based density thresholds."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "Dimas Fadhila" }]
+dependencies = [
+    "ultralytics>=8.3.0",
+    "opencv-python>=4.8.0",
+    "PyYAML>=6.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+crowd-detect = "crowd_detection.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["crowd_detection*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
