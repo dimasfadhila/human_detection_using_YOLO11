@@ -152,7 +152,7 @@ Prasyarat: Python 3.10+ dan koneksi internet untuk mengunduh weight model jika
 `yolo11l.pt` belum tersedia.
 
 ```bash
-git clone https://github.com/<username>/human_detection_using_YOLO11.git
+git clone https://github.com/dimasfadhila/human_detection_using_YOLO11.git
 cd human_detection_using_YOLO11
 
 python -m venv .venv
