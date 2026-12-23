@@ -110,7 +110,6 @@ Tabel lengkap, matriks klasifikasi, dan catatan reproduksi tersedia di
 ```text
 human_detection_using_YOLO11/
 ├── README.md
-├── AGENTS.md                   # Panduan untuk agen AI
 ├── LICENSE                     # AGPL-3.0
 ├── pyproject.toml
 ├── requirements.txt
@@ -339,15 +338,6 @@ video/gambar mentah tanpa izin.
   yang lebih beragam.
 - Web demo (Streamlit/Gradio/Hugging Face Spaces) untuk unggah gambar/video.
 - Logging time-series dan dashboard kepadatan per waktu.
-
-## Pengembangan dengan Agen AI
-
-Jika kamu melanjutkan proyek ini menggunakan agen AI (OpenCode, Codex, Claude
-Code, Cursor, atau lainnya), minta agen membaca [`AGENTS.md`](AGENTS.md)
-terlebih dahulu. Dokumen tersebut berisi ringkasan arsitektur, aturan privasi,
-perintah penting, jebakan teknis, dan alur kerja yang harus diikuti. Jika tools
-agen tidak memuat `AGENTS.md` secara otomatis, salin prompt awal yang tersedia
-di bagian akhir file tersebut.
 
 ## Lisensi & Sitasi
 
